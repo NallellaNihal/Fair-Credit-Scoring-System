@@ -1,0 +1,8 @@
+venv/
+__pycache__/
+.gradio/
+*.pyc
+*.pkl
+*.pth
+credit_report.txt
+output.pdf

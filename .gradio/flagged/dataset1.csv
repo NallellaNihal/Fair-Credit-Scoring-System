@@ -1,0 +1,5 @@
+Age,Credit Amount,Duration in Months,Sex,Housing,Job,Prediction,Good Credit Probability,Model Metrics,timestamp
+30,790000,24,male,own,2,GOOD CREDIT RISK,0.8162,"Accuracy: 0.7400
+AUC: 0.7575
+Demographic Parity Difference: 0.1000
+Equalized Odds Difference: 0.1500",2026-04-28 11:41:28.827770

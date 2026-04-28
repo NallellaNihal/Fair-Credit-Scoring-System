@@ -1,0 +1,27 @@
+Fair Credit Scoring Report
+==========================
+
+
+Prediction: APPROVED / GOOD CREDIT RISK
+
+Input Summary:
+Age: 30
+Credit Amount: 3000
+Duration: 24 months
+Sex: male
+Housing: own
+Job Level: 2
+
+Model Explanation:
+The model uses financial and demographic features from the UCI German Credit Dataset.
+XGBoost predicts whether the credit profile is good or bad.
+Fairness metrics are used to check bias between sensitive groups.
+SHAP explanation graph is generated separately as shap_summary.png.
+
+
+Model Metrics:
+
+Accuracy: 0.7400
+AUC Score: 0.7575
+Demographic Parity Difference: 0.1000
+Equalized Odds Difference: 0.1500
